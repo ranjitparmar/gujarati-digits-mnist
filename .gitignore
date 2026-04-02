@@ -1,0 +1,29 @@
+# Python
+*.py
+*.ipynb
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# OS
+.DS_Store
+.DS_Store?
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Misc
+*.log
+*.zip
+*.tar.gz
+*.egg-info/
+dist/
+build/
